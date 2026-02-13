@@ -1,0 +1,7 @@
+transformers>=4.45.0
+torch
+opencv-python
+pillow
+qwen_vl_utils
+numpy
+ffmpeg-python
