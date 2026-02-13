@@ -38,3 +38,22 @@ python pipeline.py --query "Find the scene with the red car" --video_path /path/
 -   **VQA**: `Qwen/Qwen2-VL-2B-Instruct` (via Transformers & Qwen-VL-Utils)
 
 You can change the VQA model using the `--model_path` argument.
+
+## Citation
+
+If you find this code useful, please cite our paper:
+
+**VRAG: Retrieval-Augmented Video Question Answering for Long-Form Videos**  
+[Paper Link](https://openaccess.thecvf.com/content/CVPR2025W/IViSE/html/Gia_VRAG_Retrieval-Augmented_Video_Question_Answering_for_Long-Form_Videos_CVPRW_2025_paper.html)
+
+```bibtex
+@InProceedings{Gia_2025_CVPR,
+    author    = {Gia, Bao Tran and Le, Khiem and Do, Tien and Mai, Tien-Dung and Ngo, Thanh Duc and Le, Duy-Dinh and Satoh, Shin'ichi},
+    title     = {VRAG: Retrieval-Augmented Video Question Answering for Long-Form Videos},
+    booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops},
+    month     = {June},
+    year      = {2025},
+    pages     = {3728-3737}
+}
+```
+
